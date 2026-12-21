@@ -12,7 +12,7 @@
 
 I'm a **Bachelor of Software Engineering (Hons)** graduate from **Universiti Teknologi Malaysia**, with a Diploma in Computer Science from **Universiti Malaysia Pahang**. Over the past 5+ years I've been building full-stack projects across the PHP and JavaScript ecosystems — from academic analytics platforms to airline crew scheduling prototypes.
 
-- 🎓 Graduating **UTM** — B. Software Engineering (Hons), GPA 3.46
+- 🎓 Graduated **UTM** — B. Software Engineering (Hons), GPA 3.46
 - ✈️ Recently interned at **Batik Air Malaysia**, building a full-stack Crew Scheduling System
 - 🥈 **Silver Medalist** — Malaysia Invention & Innovation Expo (MIIX) 2026
 - 🧭 Interested in **Web Development, Technical Support (IT), UI/UX & QA**
